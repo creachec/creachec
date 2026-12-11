@@ -43,6 +43,8 @@ Busque um Riot ID para ver histórico, campeões mais usados e desempenho por ro
 
 Finanças pessoais e da empresa em um app local para Windows.
 
+[![Tela do Friendo Finanças com saldos, faturas e contas pessoais e empresariais. Dados de demonstração.](assets/friendo-financas-demo.webp)](https://github.com/creachec/friendo-financas)
+
 Separe receitas, despesas e faturas de cartão entre pessoa física e jurídica. Os dados ficam no computador, e a integração com assistentes de IA pode automatizar lançamentos a partir de comprovantes e extratos.
 
 [Baixar para Windows](https://github.com/creachec/friendo-financas/releases/latest) · [Código e documentação](https://github.com/creachec/friendo-financas)<br>
