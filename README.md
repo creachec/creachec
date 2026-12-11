@@ -39,6 +39,15 @@ Busque um Riot ID para ver histórico, campeões mais usados e desempenho por ro
 [Abrir o site do DuoScope](https://duoscope.duckdns.org/) · [Detalhes técnicos](projetos/duoscope.md)<br>
 <sub>Web e Windows · JavaScript, Node.js e Electron · Código privado</sub>
 
+### Friendo Finanças
+
+Finanças pessoais e da empresa em um app local para Windows.
+
+Separe receitas, despesas e faturas de cartão entre pessoa física e jurídica. Os dados ficam no computador, e a integração com assistentes de IA pode automatizar lançamentos a partir de comprovantes e extratos.
+
+[Baixar para Windows](https://github.com/creachec/friendo-financas/releases/latest) · [Código e documentação](https://github.com/creachec/friendo-financas)<br>
+<sub>Windows · Electron, React, TypeScript e SQLite</sub>
+
 ### Aether Media
 
 Uma galeria para encontrar replays e capturas espalhados pelo PC.
