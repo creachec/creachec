@@ -91,21 +91,21 @@ Criei o **Friendo Voice** para juntar minha turma em chamadas de voz e vídeo, c
 <br>
 
 - **DuoScope** · Busque um Riot ID para ver histórico, campeões mais usados e desempenho por rota. O aplicativo complementar para Windows acompanha a seleção de campeões. O site abre em modo de demonstração, com dados simulados.<br>
-  [Site](https://duoscope.duckdns.org/) · [Detalhes técnicos](projetos/duoscope.md) · <sub>JavaScript, Node.js e Electron · Código privado</sub>
+  [Site](https://duoscope.duckdns.org/) · [Detalhes técnicos](projetos/duoscope.md) · JavaScript, Node.js e Electron · Código privado
 - **Stremio Kai Timeworn** · Adaptação comunitária do Stremio Kai para TVs LG com webOS 3.x.<br>
-  [Código e instalação](https://github.com/creachec/Stremio-Kai-Timeworn) · <sub>JavaScript</sub>
+  [Código e instalação](https://github.com/creachec/Stremio-Kai-Timeworn) · JavaScript
 - **Aether Media** · Escolha as pastas que quer indexar. A galeria agrupa os arquivos por jogo e abre imagens e vídeos no próprio navegador.<br>
-  [Código e instalação](https://github.com/creachec/aether-media) · <sub>Next.js, TypeScript e FFmpeg</sub>
+  [Código e instalação](https://github.com/creachec/aether-media) · Next.js, TypeScript e FFmpeg
 - **Conversor HDR** · Selecione um lote de capturas JXR e baixe os arquivos em AVIF HDR, um a um ou em um ZIP.<br>
-  [Código e instalação](https://github.com/creachec/conversor-hdr) · <sub>Node.js e Express</sub>
+  [Código e instalação](https://github.com/creachec/conversor-hdr) · Node.js e Express
 - **SD Organizer** · Importa as gravações, organiza por evento, dia e tipo de mídia e prepara o envio ao Drive. A edição pública começa com um evento de exemplo que você pode editar.<br>
-  [Código e instalação](https://github.com/creachec/sd-organizer) · <sub>Electron e rclone</sub>
+  [Código e instalação](https://github.com/creachec/sd-organizer) · Electron e rclone
 - **Friendo Finanças** · Separa receitas, despesas e faturas de cartão entre pessoa física e jurídica. Os dados ficam no computador, e a integração com assistentes de IA pode automatizar lançamentos a partir de comprovantes e extratos.<br>
-  [Baixar para Windows](https://github.com/creachec/friendo-financas/releases/latest) · [Código](https://github.com/creachec/friendo-financas) · <sub>Electron, React, TypeScript e SQLite</sub>
+  [Baixar para Windows](https://github.com/creachec/friendo-financas/releases/latest) · [Código](https://github.com/creachec/friendo-financas) · Electron, React, TypeScript e SQLite
 - **Mapa da Apuração** · O resultado final por município e estado, comparado com o primeiro turno e com 2022. Usa dados oficiais do TSE.<br>
-  [Mapa](https://creachec.github.io/mapa-apuracao/) · [Código](https://github.com/creachec/mapa-apuracao) · <sub>JavaScript e D3</sub>
+  [Mapa](https://creachec.github.io/mapa-apuracao/) · [Código](https://github.com/creachec/mapa-apuracao) · JavaScript e D3
 - **Contagem do Fim da 6x1** · Acompanha as etapas previstas na Emenda Constitucional 141 e traz uma linha do tempo dos direitos trabalhistas no Brasil.<br>
-  [Site](https://creachec.github.io/fim-da-6x1/) · [Código](https://github.com/creachec/fim-da-6x1) · <sub>HTML, CSS e JavaScript</sub>
+  [Site](https://creachec.github.io/fim-da-6x1/) · [Código](https://github.com/creachec/fim-da-6x1) · HTML, CSS e JavaScript
 
 </details>
 
