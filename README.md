@@ -5,7 +5,7 @@
   <img src="assets/perfil/hero.webp" alt="Binhoc, @creachec. Software e audiovisual." width="100%">
 </picture>
 
-<br><br>
+<br>
 
 Sou o Binhoc, editor de vídeo e “programador” vibecoder. **Só programo junto com IA.**<br>
 Faço apps para jogar com os amigos e ferramentas para o trabalho com vídeo.
@@ -27,9 +27,7 @@ Faço apps para jogar com os amigos e ferramentas para o trabalho com vídeo.
 
 </div>
 
-### Friendo Launcher
-
-A biblioteca inteira do PC numa tela feita para TV e controle. Ele acha sozinho os jogos de 9 lojas, como Steam, Epic e Game Pass, e de 17 emuladores. Tem interface em HDR, 9 temas com sons próprios e backup dos saves.
+O **Friendo Launcher** põe a biblioteca inteira do PC numa tela feita para TV e controle. Ele acha sozinho os jogos de 9 lojas, como Steam, Epic e Game Pass, e de 17 emuladores. Tem interface em HDR, 9 temas com sons próprios e backup dos saves.
 
 <a href="https://github.com/creachec/friendo-launcher/releases/latest"><img src="assets/perfil/btn-baixar.webp" alt="Baixar o Friendo Launcher para Windows" height="42"></a>
 <a href="https://github.com/creachec/friendo-launcher"><img src="assets/perfil/btn-codigo.webp" alt="Ver o código do Friendo Launcher" height="42"></a>
@@ -49,9 +47,7 @@ A biblioteca inteira do PC numa tela feita para TV e controle. Ele acha sozinho 
 
 </div>
 
-### Friendo Voice
-
-Criei o Friendo para juntar minha turma em chamadas de voz e vídeo, com chat, compartilhamento de tela e perfis personalizáveis. Dá para transmitir pelo app de Windows e acompanhar as chamadas pelo Android. Por enquanto, só entra quem tem convite.
+Criei o **Friendo Voice** para juntar minha turma em chamadas de voz e vídeo, com chat, compartilhamento de tela e perfis personalizáveis. Dá para transmitir pelo app de Windows e acompanhar as chamadas pelo Android. Por enquanto, só entra quem tem convite.
 
 <a href="https://friendo.137-131-179-91.sslip.io/"><img src="assets/perfil/btn-conhecer.webp" alt="Conhecer o Friendo Voice" height="42"></a>
 <a href="https://friendo.137-131-179-91.sslip.io/desktop2/video/principal-1080p.mp4"><img src="assets/perfil/btn-video.webp" alt="Ver o vídeo do Friendo Voice" height="42"></a>
